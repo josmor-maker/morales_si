@@ -47,6 +47,11 @@
   ],
   "bluesky": [
     {
+      "text": "I made this post some time ago, do you think it is still accurate?\n\nThe vibe is only as good as the guidance you give.\n\nTreat AI like a junior teammate: guide it, check its work, and don't let it ship unchecked.\nhttps://automato.substack.com/p/vibe-coding-is-both-sides-of-the",
+      "url": "https://bsky.app/profile/morales.si/post/3n4oxbpzpjq2a",
+      "date": "2026-12-15T07:43:09.688Z"
+    },
+    {
       "text": "If you can't map your process clearly, you can't automate it.\n\nTools can connect apps and even add AI into the flow, but if the workflow itself is messy, the automation will fail or create more problems.\n\nhttps://growingfearless.substack.com/p/master-flow-diagrams-before-ai-powered",
       "url": "https://bsky.app/profile/morales.si/post/3n3odx2j35r2o",
       "date": "2026-12-02T08:31:59.637Z"
@@ -65,11 +70,6 @@
       "text": "The Engineering Mind: the capacity to zoom out to see the forest (context, systems, big picture) and then zoom in to study the trees (details, causes, impact).\n\nIt doesn't stay in theory. It pushes you to act.\n\nhttps://automato.substack.com/p/develop-your-engineering-mind",
       "url": "https://bsky.app/profile/morales.si/post/3n34la5kswh2k",
       "date": "2026-11-25T06:54:25.722Z"
-    },
-    {
-      "text": "I like to philosophize about AGI, but what about ChatGPT, Claude and Gemini doing that while I watch?\nSomeone else thought about it and made it a video:\nhttps://youtu.be/4j72NRNsFHs",
-      "url": "https://bsky.app/profile/morales.si/post/3n2ytzvhrnp2g",
-      "date": "2026-11-23T19:21:19.912Z"
     }
   ]
 }
