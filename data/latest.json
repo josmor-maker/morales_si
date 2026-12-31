@@ -47,6 +47,16 @@
   ],
   "bluesky": [
     {
+      "text": "LLMs share a limitation with us: language.\nBut traditional software, like SQL databases, is deterministic and doesn't hallucinate.\n\nhttps://substack.com/profile/17146826-jose-antonio-morales/note/c-341845271",
+      "url": "https://bsky.app/profile/morales.si/post/3n5vzho26q726",
+      "date": "2026-12-30T20:36:06.346Z"
+    },
+    {
+      "text": "I'm entering 2027 with a good client and healthy coworking spaces.\n\nAnother side of me deeply dislikes the wars. I would like to see more peace and relief, especially for my close Ukrainian friends.",
+      "url": "https://bsky.app/profile/morales.si/post/3n5vbx4wdbm2w",
+      "date": "2026-12-30T13:35:16.066Z"
+    },
+    {
       "text": "I published 13 charts. I didn't draw any of them. I gave Claude the survey answers, and Claude created, styled, and published every chart in my Datawrapper account. I only pasted the links into Substack.\n\nhttps://automato.substack.com/p/live-charts-claude-and-datawrapper",
       "url": "https://bsky.app/profile/morales.si/post/3n5tnovvemo2h",
       "date": "2026-12-29T22:00:04.955Z"
@@ -60,16 +70,6 @@
       "text": "Chatting with an AI already stopped being enough in 2026. If you design the workflow, you keep your judgment within it. If you only use what someone else designed, you might become redundant.\n\nhttps://automato.substack.com/p/2027-ai-gets-personal",
       "url": "https://bsky.app/profile/morales.si/post/3n5pwv3evjr2w",
       "date": "2026-12-28T10:33:57.567Z"
-    },
-    {
-      "text": "I made this post some time ago, do you think it is still accurate?\n\nThe vibe is only as good as the guidance you give.\n\nTreat AI like a junior teammate: guide it, check its work, and don't let it ship unchecked.\nhttps://automato.substack.com/p/vibe-coding-is-both-sides-of-the",
-      "url": "https://bsky.app/profile/morales.si/post/3n4oxbpzpjq2a",
-      "date": "2026-12-15T07:43:09.688Z"
-    },
-    {
-      "text": "If you can't map your process clearly, you can't automate it.\n\nTools can connect apps and even add AI into the flow, but if the workflow itself is messy, the automation will fail or create more problems.\n\nhttps://growingfearless.substack.com/p/master-flow-diagrams-before-ai-powered",
-      "url": "https://bsky.app/profile/morales.si/post/3n3odx2j35r2o",
-      "date": "2026-12-02T08:31:59.637Z"
     }
   ]
 }
